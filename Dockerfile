@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.24.4
+FROM docker.io/alpine:3.25.1
 
 # install php84(,-fpm) and bash packages
 RUN apk --no-cache add php84 php84-fpm bash
